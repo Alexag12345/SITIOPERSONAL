@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TEVRA Corporation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b1f2a;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.8);
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+z-index:1000;
+}
+
+nav h1{
+color:#00d4ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+url('https://images.unsplash.com/photo-1588776814546-ec7e7b9b6a44');
+background-size:cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:50px;
+color:#00d4ff;
+animation:fadeUp 1.5s;
+}
+
+.hero p{
+max-width:600px;
+margin:20px;
+}
+
+/* BOTONES */
+.btn{
+background:#00d4ff;
+padding:12px 25px;
+border:none;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#008fb3;
+}
+
+/* SECCIONES */
+section{
+padding:80px 40px;
+}
+
+/* CARDS */
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+flex:1;
+background:#132f3f;
+padding:20px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+/* ANIMACIONES */
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1;}
+}
+
+/* FOOTER */
+footer{
+background:black;
+padding:20px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h1>TEVRA</h1>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#nosotros">Nosotros</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#alianzas">Alianzas</a></li>
+<li><a href="#equipo">Equipo</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+<h2>TEVRA CORPORATION</h2>
+<p>Tecnología Biomédica que salva vidas en Honduras</p>
+<button class="btn">Conócenos</button>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+<h2>Sobre Nosotros</h2>
+
+<p>
+TEVRA es una empresa dedicada al desarrollo de tecnologías biomédicas innovadoras que integran informática, ingeniería y medicina.
+Su objetivo es mejorar la calidad de vida mediante dispositivos médicos inteligentes y soluciones digitales avanzadas.
+</p>
+
+<h3>Misión</h3>
+<p>
+Resolver el acceso limitado a tecnología médica moderna ofreciendo soluciones accesibles y seguras para estudiantes, emprendedores y hospitales.
+</p>
+
+<h3>Visión</h3>
+<p>
+Ser una empresa líder en innovación tecnológica que impulse el desarrollo social y médico en Honduras.
+</p>
+
+<h3>Valores</h3>
+<p>
+Innovación, responsabilidad social, compromiso, ética profesional y excelencia.
+</p>
+
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+<h2>Servicios y Productos</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Asistencia Respiratoria Inteligente</h3>
+<p>Sistemas avanzados para monitoreo en tiempo real.</p>
+</div>
+
+<div class="card">
+<h3>Implantes Biomédicos</h3>
+<p>Dispositivos diseñados para mejorar la vida de pacientes.</p>
+</div>
+
+<div class="card">
+<h3>Software Médico</h3>
+<p>Plataformas digitales para hospitales y brigadas médicas.</p>
+</div>
+</div>
+
+</section>
+
+<!-- ALIANZAS -->
+<section id="alianzas">
+<h2>Alianzas Estratégicas</h2>
+
+<p>
+TEVRA trabaja con hospitales, fundaciones y brigadas médicas para mejorar la atención en Honduras.
+</p>
+
+<ul>
+<li>Fundación Teletón Honduras</li>
+<li>Hospital del Valle</li>
+<li>Hospital Escuela</li>
+<li>Hospital Militar</li>
+<li>Liga Contra el Cáncer</li>
+<li>CAMO</li>
+<li>Medical Wings</li>
+<li>Fundación HELP</li>
+<li>Save the Children</li>
+</ul>
+
+</section>
+
+<!-- EQUIPO -->
+<section id="equipo">
+<h2>Equipo Directivo</h2>
+
+<p><strong>CEO – Alexa Garay:</strong> Directora general encargada de la estrategia y liderazgo de la empresa.</p>
+
+<p><strong>CTO – Brizo Torres:</strong> Encargado de la tecnología, desarrollo de software biomédico e innovación.</p>
+
+<p><strong>COO – Kenneth Membreño:</strong> Responsable de operaciones, logística y ejecución de proyectos.</p>
+
+</section>
+
+<!-- TECNOLOGIA -->
+<section>
+<h2>Tecnología</h2>
+
+<p>
+TEVRA utiliza sistemas de monitoreo en tiempo real, bases de datos médicas, inteligencia digital y plataformas seguras
+para optimizar diagnósticos y mejorar la atención médica.
+</p>
+
+</section>
+
+<!-- CONTROL -->
+<section>
+<h2>Control Tecnológico de Clientes</h2>
+
+<p>
+Se utilizan sistemas digitales para registrar pacientes, monitorear datos médicos, generar reportes y evaluar el rendimiento.
+</p>
+
+</section>
+
+<!-- INGRESOS -->
+<section>
+<h2>Fuentes de Ingreso</h2>
+
+<ul>
+<li>Servicios tecnológicos en brigadas</li>
+<li>Implementación de sistemas médicos</li>
+<li>Mantenimiento y soporte</li>
+<li>Software personalizado</li>
+</ul>
+
+</section>
+
+<!-- COSTOS -->
+<section>
+<h2>Estructura de Costos</h2>
+
+<ul>
+<li>Desarrollo tecnológico</li>
+<li>Equipos biomédicos</li>
+<li>Personal especializado</li>
+<li>Investigación e innovación</li>
+</ul>
+
+</section>
+
+<!-- IMPACTO -->
+<section>
+<h2>Impacto de TEVRA</h2>
+
+<p>
+TEVRA moderniza hospitales, mejora la atención médica, apoya comunidades vulnerables
+y contribuye al desarrollo del sistema de salud en Honduras.
+</p>
+
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+<h2>Contacto</h2>
+
+<form>
+<input type="text" placeholder="Nombre"><br><br>
+<input type="email" placeholder="Correo"><br><br>
+<textarea placeholder="Mensaje"></textarea><br><br>
+<button class="btn">Enviar</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 TEVRA Corporation</p>
+</footer>
+
+</body>
+</html>
